@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AutoShip — Fast & Secure Car Shipping Worldwide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">AutoShip</div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#track">Track</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Fast & Secure Car Shipping Worldwide</h1>
+      <p>Door-to-door vehicle transport with real-time tracking and reliable handling. Competitive rates, insured transit.</p>
+      <a class="btn" href="#track">Track your shipment</a>
+    </section>
+
+    <section id="services" class="card">
+      <h2>Our Services</h2>
+      <div class="grid">
+        <div class="card-item">
+          <h3>International Shipping</h3>
+          <p>We ship cars between continents with full customs support.</p>
+        </div>
+        <div class="card-item">
+          <h3>Domestic Transport</h3>
+          <p>Safe and insured road transport in the United States.</p>
+        </div>
+        <div class="card-item">
+          <h3>Door-to-door Delivery</h3>
+          <p>Pickup from seller and delivery to buyer's address.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="track" class="card">
+      <h2>Track Your Shipment</h2>
+      <p>Enter your tracking number to see current status.</p>
+      <form id="trackForm" onsubmit="return false;">
+        <input id="tn" placeholder="Enter tracking number (example: SPS-1618033988)" />
+        <button class="btn" id="trackBtn">Track</button>
+      </form>
+      <div id="trackResult" class="result"></div>
+      <p class="hint">This demo form calls a placeholder API. When you connect the real API, it will show live status.</p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact Us</h2>
+      <p>Email: <a href="mailto:autoship08@gmail.com">autoship08@gmail.com</a></p>
+      <p>Phone: <a href="tel:+14793953207">+1 (479) 395-3207</a></p>
+      <form id="contactForm" onsubmit="return false;">
+        <input id="name" placeholder="Your name" required/>
+        <input id="email" placeholder="Your email" required/>
+        <textarea id="message" placeholder="Message" rows="4"></textarea>
+        <button class="btn" id="sendBtn">Send Message</button>
+      </form>
+      <div id="contactResult" class="result"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© AutoShip — All rights reserved</div>
+      <div class="small">Simple & professional car shipping site</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
